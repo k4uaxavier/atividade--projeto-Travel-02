@@ -337,7 +337,7 @@ ul a {
 
 
 
-/* ============= BANNER DE PROMOÇÃO ============= */
+/* BANNER DE PROMOÇÃO  */
 .banner-promo {
   padding: 120px 5%;
   background: #fffaf7;            /* fundo bem clarinho laranja */
@@ -403,7 +403,7 @@ ul a {
 }
 
 
-/* POPULAR THINGS TO DO - 3 EM CIMA + 3 EMBAIXO */
+/* POPULAR THINGS TO DO  */
 .atividades{padding:100px 20px;background:#fff}
 .container{max-width:1400px;margin:auto}
 
@@ -548,7 +548,7 @@ ul a {
   font-weight: bold;
 }
 
-/* CUSTOMER REVIEWS - SIMPLES E IGUAL AO PRINT */
+/* CUSTOMER REVIEWS */
 .reviews{
   padding: 120px 20px;
   background: #fff;
@@ -629,7 +629,7 @@ ul a {
   color: #05073C;
 
 }
-/* BANNER APP PROMO - FUNDO É IMAGEM */
+/* BANNER APP PROMO */
 .app-promo{
   position: relative;
   padding: 120px 20px;
@@ -699,7 +699,7 @@ ul a {
   cursor: pointer;
 }
 
-/* TRAVEL ARTICLES - 3 LADO A LADO (PERFEITO) */
+/* TRAVEL ARTICLES */
 .travel-articles{
   padding: 100px 20px;
   background: #fff;
@@ -762,7 +762,7 @@ ul a {
   color: #05073C;
   font-weight: 600;
 }
-/* FOOTER - 100% IGUAL AO PRINT */
+
 .footer{
   background: #fff5f0;
   padding: 80px 40px 40px;
