@@ -1,272 +1,517 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Viotours</title>
-<link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Viatours - Sua próxima aventura</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <img src="assets/banner.jpg" alt="logo">
-        <div class="logo">viotours</div>
-        <nav>
-            <a href="#">Search destinations or activities</a>
-            <a href="#">Destinations</a>
-            <a href="#">Activities</a>
-            <a href="#">USD</a>
-        </nav>
-        <a href="#" class="sign-up">Login</a>
-    </header>
 
-    <main>
-        <section>
-            <h1>Your world of joy</h1>
-            <p>Try new local escapes to far-flung adventures, find what makes you happy anytime, anywhere.</p>
-            <div>
-                <label for="where">Where</label>
-                <input type="text" id="where" placeholder="Search destinations">
-            </div>
-            <div>
-                <label for="when">When</label>
-                <input type="text" id="when" value="February 05 - March 14">
-            </div>
-            <div>
-                <label for="tour-type">Tour Type</label>
-                <select id="tour-type">
-                    <option>All tour</option>
-                </select>
-            </div>
-            <button>Search</button>
-        </section>
+  <!-- CABEÇALHO -->
+  <header>
+    <nav>
+      <div class="logo">
+        <img src="assets/logo.png" alt="Viatours">
+      </div>
 
-        <section>
-            <h2>Why choose Tourz</h2>
-            <div>
-                <div>
-                    <img src="assets/Icon-flexibility.png" alt="Ultimate Flexibility">
-                    <h3>Ultimate Flexibility</h3>
-                    <p>You're in control, with free cancellation and payment options to satisfy any plan or budget.</p>
-                </div>
-                <div>
-                    <img src="assets/icon-experiences.png" alt="Memorable experiences">
-                    <h3>Memorable experiences</h3>
-                    <p>Browse and book tours and activities so incredible, you'll want to tell your friends.</p>
-                </div>
-                <div>
-                    <img src="assets/icons-quality.png" alt="Quality at our core">
-                    <h3>Quality at our core</h3>
-                    <p>High-quality standards. Millions of reviews. A tourz company.</p>
-                </div>
-                <div>
-                    <img src="assets/icons-support.png" alt="Award-winning support">
-                    <h3>Award-winning support</h3>
-                    <p>New price? New plan? No problem. We're here to help, 24/7.</p>
-                </div>
-            </div>
-        </section>
+      <ul>
+        <li><a class="busca-cabecalho">Search destinations or activities</a></li>
+        <li><a>Destinations</a></li>
+        <li><a>Activities</a></li>
+        <li><a>USD</a></li>
+        <li><a>Sign up</a></li>
+      </ul>
 
-        <section>
-            <h2>Trending destinations</h2>
-            <a href="#">See all</a>
-            <div>
-                <div>
-                    <img src="assets/img-paris.png" alt="Paris">
-                    <h4>Paris</h4>
-                    <p>150+ Tours</p>
-                </div>
-                <div>
-                    <img src="assets/img-singapore.png" alt="Singapore">
-                    <h4>Singapore</h4>
-                    <p>300+ Tours</p>
-                </div>
-                <div>
-                    <img src="assets/img-roma.png" alt="Rome">
-                    <h4>Rome</h4>
-                    <p>600+ Tours</p>
-                </div>
-                <div>
-                    <img src="assets/img-bangok.png" alt="Bangkok">
-                    <h4>Bangkok</h4>
-                    <p>95+ Tours</p>
-                </div>
-                <div>
-                    <img src="assets/img-bali.png" alt="Bali">
-                    <h4>Bali</h4>
-                    <p>650+ Tours</p>
-                </div>
-                <div>
-                    <img src="assets/img-pnuket.png" alt="Phuket">
-                    <h4>Phuket</h4>
-                    <p>200+ Tours</p>
-                </div>
-                <div>
-                    <img src="assets/img-tokyo.png" alt="Tokyo">
-                    <h4>Tokyo</h4>
-                    <p>700+ Tours</p>
-                </div>
-                <div>
-                    <img src="assets/img-copadocia.png" alt="Cappadocia">
-                    <h4>Cappadocia</h4>
-                    <p>50+ Tours</p>
-                </div>
-            </div>
-        </section>
+      <div>
+        <button class="btn-laranja">Log in</button>
+      </div>
+    </nav>
+  </header>
 
-        <section>
-            <h2>Find Popular Tours</h2>
-            <a href="#">See all</a>
-            <div>
-                <div>
-                    <img src="assets/div.tourCard__image01.png" alt="imagem 1 do tour card">
-                    <p>Paris, France</p>
-                    <h4>Centipede Tour - Guided Arizona Desert Tour by ATV</h4>
-                    <p>4.8 (243)</p>
-                    <p>4 days</p>
-                    <p>From $189.25</p>
-                </div>
-                <div>
-                    <img src="assets/div.tourCard__image02.png" alt="imagem 2 do tour card">
-                    <p>New York, USA</p>
-                    <h4>Molokini and Turtle Town Snorkeling Adventure Aboard</h4>
-                    <p>4.8 (243)</p>
-                    <p>4 days</p>
-                    <p>From $225</p>
-                </div>
-                <div>
-                    <img src="assets/div.tourCard__image03.png" alt="imagem 3 do tour card">
-                    <p>London, UK</p>
-                    <h4>Westminster Walking Tour & Westminster Abbey Entry</h4>
-                    <p>4.8 (243)</p>
-                    <p>4 days</p>
-                    <p>From $943</p>
-                </div>
-            </div>
-        </section>
+  <!-- HERO / BANNER PRINCIPAL -->
+  <section class="banner-principal">
+    <div class="conteudo-banner">
+      <div class="texto-central">
+        <h1>Your world of joy</h1>
+        <p>From local escapes to far-flung adventures, find what makes you happy anytime, anywhere</p>
+      </div>
 
-        <section>
-            <h2>Grab up to **35% off** on your favorite Destination</h2>
-            <p>Limited time offer, don't miss the opportunity</p>
-            <button>Book now</button>
-
-            <h2>Popular things to do</h2>
-            <a href="#">See all</a>
-            <div>
-                <div>
-                    <img src="assets/thing-cruises.jpg" alt="Cruises">
-                    <p>Cruises</p>
-                </div>
-                <div>
-                    <img src="assets/thing-beach.jpg" alt="Beach Tours">
-                    <p>Beach Tours</p>
-                </div>
-                <div>
-                    <img src="assets/thing-city.jpg" alt="City Tours">
-                    <p>City Tours</p>
-                </div>
-                <div>
-                    <img src="assets/thing-museum.jpg" alt="Museum Tour">
-                    <p>Museum Tour</p>
-                </div>
-                <div>
-                    <img src="assets/thing-food.jpg" alt="Food">
-                    <p>Food</p>
-                </div>
-                <div>
-                    <img src="assets/thing-hiking.jpg" alt="Hiking">
-                    <p>Hiking</p>
-                </div>
-            </div>
-        </section>
-
-        <section>
-            <h2>Customer Reviews</h2>
-            <img src="assets/reviewer.jpg" alt="John Smith">
-            <p>"Excellent Service!"</p>
-            <p>I had an amazing experience with this company. The service was top-notch, and the staff was incredibly friendly. I highly recommend them!</p>
-            <p>John Smith</p>
-            <p>Traveler</p>
-            <div>
-                <span></span>
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
-
-            <h2>Get **5% off** your 1st app booking</h2>
-            <p>Booking's better on the app. Use promo code "ToutBooking" to save!</p>
-            <p>Get a magic link sent to your email</p>
-            <input type="email" placeholder="Your email address">
-            <button>Send</button>
-        </section>
-
-        <section>
-            <h2>Travel Articles</h2>
-            <a href="#">See all</a>
-            <div>
-                <div>
-                    <p>Trips</p>
-                    <p>April 06 2023 | By Ali Tufan</p>
-                    <h4>Kenya vs Tanzania Safari: The Better African Safari Experience</h4>
-                </div>
-                <div>
-                    <p>Trips</p>
-                    <p>April 07 2023 | By Emily Johnson</p>
-                    <h4>Exploring the Serengeti: A Wildlife Adventure</h4>
-                </div>
-                <div>
-                    <p>Trips</p>
-                    <p>April 08 2023 | By Maxwell Rhodes</p>
-                    <h4>Into the Wild: An Unforgettable Safari Journey</h4>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer>
-        <p>Speak to our expert at: **1-800-453-6744**</p>
-        <p>Follow Us</p>
-
-        <div>
-            <h4>Contact</h4>
-            <p>328 Queensberry Street, North Melbourne VIC3001, Australia.</p>
-            <a href="mailto:hi@viotours.com">hi@viotours.com</a>
+      <!-- FORMULÁRIO DE BUSCA -->
+      <div class="form-busca">
+        <div class="campo">
+          <div class="icone"></div>
+          <div class="texto-campo">
+            <h3>Where</h3>
+            <p>Search destinations</p>
+          </div>
         </div>
 
-        <div>
-            <h4>Company</h4>
-            <a href="#">About Us</a>
-            <a href="#">Tourz Reviews</a>
-            <a href="#">Contact Us</a>
-            <a href="#">Travel Guides</a>
-            <a href="#">Data Policy</a>
-            <a href="#">Cookie Policy</a>
-            <a href="#">Legal</a>
-            <a href="#">Sitemap</a>
+        <div class="campo">
+          <div class="icone"></div>
+          <div class="texto-campo">
+            <h3>When</h3>
+            <p>February 05 ~ March 14</p>
+          </div>
         </div>
 
-        <div>
-            <h4>Support</h4>
-            <a href="#">Get in Touch</a>
-            <a href="#">Help center</a>
-            <a href="#">Live chat</a>
-            <a href="#">How it works</a>
+        <div class="campo">
+          <div class="icone"></div>
+          <div class="texto-campo">
+            <h3>Tour Type</h3>
+            <p>All tour</p>
+          </div>
         </div>
 
-        <div>
-            <h4>Newsletter</h4>
-            <p>Subscribe to the free newsletter and stay up to date</p>
-            <input type="email" placeholder="Your email address">
-            <button>Send</button>
+        <button class="btn-search">Search</button>
+      </div>
+    </div>
+  </section>
 
-            <h4>Mobile Apps</h4>
-            <a href="#">iOS App</a>
-            <a href="#">Android App</a>
+  <!-- POR QUE ESCOLHER A GENTE -->
+  <section class="secao-motivos">
+    <div class="container">
+      <h2 class="titulo-secao">Why choose Tourz</h2>
+
+      <div class="motivos">
+        <div class="motivo">
+          <img src="assets/icon-flexibility.png" alt="">
+          <h3>Ultimate flexibility</h3>
+          <p>You’re in control, with free cancellation and payment options to satisfy any plan or budget.</p>
         </div>
 
-        <p>© Copyright Viotours 2024</p>
-        <img src="assets/payment-logos.png" alt="Payment Methods">
-    </footer>
+        <div class="motivo">
+          <img src="assets/icon-experience.png" alt="">
+          <h3>Memorable experiences</h3>
+          <p>Browse and book tours and activities so incredible, you’ll want to tell your friends.</p>
+        </div>
+
+        <div class="motivo">
+          <img src="assets/icon-quality.png" alt="">
+          <h3>Quality at our core</h3>
+          <p>High-quality standards. Millions of reviews. A tourz company.</p>
+        </div>
+
+        <div class="motivo">
+          <img src="assets/icon-support.png" alt="">
+          <h3>Award-winning support</h3>
+          <p>New price? New plan? No problem. We’re here to help, 24/7.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+    <!-- TRENDING DESTINATIONS -->
+  <section class="secao-trending">
+    <div class="container">
+      <div class="cabecalho-secao">
+        <h2>Trending destinations</h2>
+        <a class="ver-todos">See all</a>
+      </div>
+
+      <div class="destinos-circulares">
+        <div class="destino">
+          <img src="assets/img-paris.png" alt="Paris">
+          <p>Paris</p>
+          <small>100+ Tours</small>
+        </div>
+        <div class="destino">
+          <img src="assets/img-singapore.png" alt="Singapore">
+          <p>Singapore</p>
+          <small>300+ Tours</small>
+        </div>
+        <div class="destino">
+          <img src="assets/img-roma.png" alt="Roma">
+          <p>Roma</p>
+          <small>400+ Tours</small>
+        </div>
+        <div class="destino">
+          <img src="assets/img-bangok.png" alt="Bangkok">
+          <p>Bangkok</p>
+          <small>100+ Tours</small>
+        </div>
+        <div class="destino">
+          <img src="assets/img-bali.png" alt="Bali">
+          <p>Bali</p>
+          <small>600+ Tours</small>
+        </div>
+        <div class="destino">
+          <img src="assets/img-pnuket.png" alt="Phuket">
+          <p>Phuket</p>
+          <small>200+ Tours</small>
+        </div>
+        <div class="destino">
+          <img src="assets/img-tokyo.png" alt="Tokyo">
+          <p>Tokyo</p>
+          <small>700+ Tours</small>
+        </div>
+        <div class="destino">
+          <img src="assets/img-copadocia.png" alt="Cappadocia">
+          <p>Cappadocia</p>
+          <small>900+ Tours</small>
+        </div>
+      </div>
+      <div class="pontinhos">....</div>
+    </div>
+  </section>
+    <!-- FIND POPULAR TOURS -->
+  <section class="secao-tours">
+    <div class="container">
+      <div class="cabecalho-secao">
+        <h2>Find Popular Tours</h2>
+        <a class="ver-todos">See all</a>
+      </div>
+
+      <div class="grade-tours">
+        <!-- PRIMEIRA LINHA - 4 cards -->
+        <div class="card-tour">
+          <img src="assets/Arizona.png" alt="Arizona">
+          <span class="tag-local">Paris, France</span>
+          <h3>Centipede Tour - Guided Arizona Desert Tour by ATV</h3>
+          <p class="rating">4.8 (243)</p>
+          <div class="info-preco">
+            <span>4 days</span>
+            <strong>From $189.25</strong>
+          </div>
+        </div>
+
+        <div class="card-tour">
+          <img src="assets/Molokini.png" alt="Molokini">
+          <span class="tag-local">New York, USA</span>
+          <h3>Molokini and Turtle Town Snorkeling Adventure Aboard</h3>
+          <p class="rating">4.8 (243)</p>
+          <div class="info-preco">
+            <span>4 days</span>
+            <strong>From $225</strong>
+          </div>
+        </div>
+
+        <div class="card-tour">
+          <img src="assets/Westminster.png" alt="Westminster">
+          <span class="tag-local">London, UK</span>
+          <h3>Westminster Walking Tour & Westminster Abbey Entry</h3>
+          <p class="rating">4.8 (243)</p>
+          <div class="info-preco">
+            <span>4 days</span>
+            <strong>From $943</strong>
+          </div>
+        </div>
+
+        <div class="card-tour">
+          <img src="assets/Oahu.png" alt="Oahu">
+          <span class="tag-local">New York, USA</span>
+          <h3>All Inclusive Ultimate Circle Island Day Tour with Lunch</h3>
+          <p class="rating">4.8 (243)</p>
+          <div class="info-preco">
+            <span>4 days</span>
+            <strong>From $771</strong>
+          </div>
+        </div>
+
+        <!-- SEGUNDA LINHA - mais 4 cards -->
+        <div class="card-tour">
+          <img src="assets/Space Center.png" alt="Space Center">
+          <span class="tag-local">Paris, France</span>
+          <h3>Space Center Houston Admission Ticket</h3>
+          <p class="rating">4.8 (243)</p>
+          <div class="info-preco">
+            <span>4 days</span>
+            <strong>From $189.25</strong>
+          </div>
+        </div>
+
+        <div class="card-tour">
+          <img src="assets/Clear Kayak.png" alt="Clear Kayak">
+          <span class="tag-local">New York, USA</span>
+          <h3>Clear Kayak Tour of Shell Key Preserve and Tampa Bay Area</h3>
+          <p class="rating">4.8 (243)</p>
+          <div class="info-preco">
+            <span>4 days</span>
+            <strong>From $225</strong>
+          </div>
+        </div>
+
+        <div class="card-tour">
+          <img src="assets/Salem.png" alt="Salem">
+          <span class="tag-local">London, UK</span>
+          <h3>History and Hauntings of Salem Guided Walking Tour</h3>
+          <p class="rating">4.8 (243)</p>
+          <div class="info-preco">
+            <span>4 days</span>
+            <strong>From $943</strong>
+          </div>
+        </div>
+
+        <div class="card-tour">
+          <img src="assets/Mauna Kea.png" alt="Mauna Kea">
+          <span class="tag-local">New York, USA</span>
+          <h3>Mauna Kea Summit Sunset and Stars Free Astro Photos Hilo Kona Waikoloa Pick Up</h3>
+          <p class="rating">4.8 (243)</p>
+          <div class="info-preco">
+            <span>4 days</span>
+            <strong>From $771</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+    <!-- BANNER DE PROMOÇÃO -->
+  <section class="banner-promo">
+    <div class="container">
+      <div class="conteudo-promo">
+        <h2>
+          Grab up to <span class="destaque-laranja">35% off</span><br>
+          on your favorite<br>
+          Destination
+        </h2>
+        <p>Limited time offer, don't miss the opportunity</p>
+        <button class="btn-promo">Book Now</button>
+      </div>
+
+      <div class="imagem-promo">
+        <img src="assets/promo.png" alt="Promoção">
+      </div>
+    </div>
+  </section>
+    
+<!-- POPULAR THINGS TO DO - FINAL E 100% IGUAL AO PRINT -->
+<section class="atividades">
+  <div class="container">
+    <div class="topo">
+      <h2>Popular things to do</h2>
+      <a class="see">See all</a>
+    </div>
+
+    <!-- LINHA DE CIMA - 2 cards -->
+    <div class="linha cima">
+      <div class="box alto"><img src="assets/Cruises.png" alt="Cruises"><span>Cruises</span></div>
+      <div class="box alto"><img src="assets/City Tours.png" alt="City Tours"><span>City Tours</span></div>
+    </div>
+
+    <!--LINHA DO MEIO - 1 CARD -->
+    <div class="linha meio">
+     <div class="box grande"><img src="assets/Beach Tours.png" alt="Beach Tours"><span>Beach Tours</span></div>   
+
+    </div>
+
+    <!-- LINHA DE BAIXO - 3 cards -->
+    <div class="linha baixo">
+      <div class="box pequeno"><img src="assets/Museum Tour.png" alt="Museum"><span>Museum Tour</span></div>
+      <div class="box pequeno"><img src="assets/Food.png" alt="Hiking"><span>Food</span></div>
+      <div class="box pequeno"><img src="assets/Hiking.png" alt="Hiking"><span>Hiking</span></div>
+    </div>
+  </div>
+</section>
+<!-- TOP TRENDING CARROSSEL -->
+<section class="top-trending">
+  <div class="container">
+    <div class="topo">
+      <h2>Top Trending</h2>
+      <a class="see">See all</a>
+    </div>
+
+    <div class="carrossel">
+      <!-- Card 1 -->
+      <div class="card-trend">
+        <img src="assets/Arizona.png" alt="Arizona">
+        <div class="info">
+          <p class="local">Paris, France</p>
+          <h3>Centipede Tour - Guided Arizona Desert Tour by ATV</h3>
+          <p class="rating">4.8 <span>(243)</span></p>
+          <div class="preco">
+            <span>4 days</span>
+            <strong>From $189.25</strong>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="card-trend">
+        <img src="assets/Molokini.png" alt="Molokini">
+        <div class="info">
+          <p class="local">New York, USA</p>
+          <h3>Molokini and Turtle Town Snorkeling Adventure Aboard</h3>
+          <p class="rating">4.8 <span>(243)</span></p>
+          <div class="preco">
+            <span>4 days</span>
+            <strong>From $225</strong>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="card-trend">
+        <img src="assets/Westminster.png" alt="Westminster">
+        <div class="info">
+          <p class="local">London, UK</p>
+          <h3>Westminster Walking Tour & Westminster Abbey Entry</h3>
+          <p class="rating">4.8 <span>(243)</span></p>
+          <div class="preco">
+            <span>4 days</span>
+            <strong>From $943</strong>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="card-trend">
+        <img src="assets/Oahu.png" alt="Oahu">
+        <div class="info">
+          <p class="local">New York, USA</p>
+          <h3>All Inclusive Ultimate Circle Island Day Tour with Lunch</h3>
+          <p class="rating">4.8 <span>(243)</span></p>
+          <div class="preco">
+            <span>4 days</span>
+            <strong>From $771</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CUSTOMER REVIEWS -->
+<section class="reviews">
+  <div class="container">
+    <h2>Customer Reviews</h2>
+
+    <div class="review-card">
+      <div class="aspas">
+        <img src="assets/aspas.png" alt="">
+      </div>
+
+      <div class="foto">
+        <img src="assets/avatar.png" alt="">
+      </div>
+
+      <p class="titulo">Excellent Service!</p>
+
+      <p class="texto">
+        I had an amazing experience with this company. The service was top-notch, 
+        and the staff was incredibly friendly. I highly recommend them!
+      </p>
+
+      <p class="nome">John Smith</p>
+      <p class="tipo">Traveler</p>
+
+      <div class="pontinhos">....</div>
+    </div>
+  </div>
+</section>
+<!-- BANNER APP PROMO - FUNDO COM IMAGEM -->
+<section class="app-promo">
+  <div class="fundo">
+    <img src="assets/fundo.png" alt="">
+  </div>
+
+  <div class="container">
+    <div class="conteudo">
+      <h2>Get 5% off your 1st<br>app booking</h2>
+      <p class="sub">Booking's better on the app. Use promo code<br><strong>"TourBooking"</strong> to save!</p>
+
+      <form class="form-email">
+        <p>Get a magic link sent to your email</p>
+        <div class="campo">
+          <input type="email" placeholder="Email">
+          <button type="submit">Send</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  
+</section>
+
+<!-- TRAVEL ARTICLES - 3 LADO A LADO -->
+<section class="travel-articles">
+  <div class="container">
+    <div class="topo">
+      <h2>Travel Articles</h2>
+      <a href="#" class="see">See all</a>
+    </div>
+
+    <div class="artigos">
+      <div class="artigo">
+        <div class="categoria">Trips</div>
+        <div class="placeholder-img"></div>
+        <p class="data">April 06 2023 <span>By Ali Tufan</span></p>
+        <h3>Kenya vs Tanzania Safari: The Better African Safari Experience</h3>
+      </div>
+
+      <div class="artigo">
+        <div class="categoria">Trips</div>
+        <div class="placeholder-img"></div>
+        <p class="data">April 07 2023 <span>By Emily Johnson</span></p>
+        <h3>Exploring the Serengeti: A Wildlife Adventure</h3>
+      </div>
+
+      <div class="artigo">
+        <div class="categoria">Trips</div>
+        <div class="placeholder-img"></div>
+        <p class="data">April 08 2023 <span>By Maxwell Rhodes</span></p>
+        <h3>Into the Wild: An Unforgettable Safari Journey</h3>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- FOOTER - 100% IGUAL AO PRINT -->
+<footer class="footer">
+  <div class="container">
+
+    <!-- Linha de cima -->
+    <div class="footer-top">
+      <p>Speak to our expert at <strong>1-800-453-6744</strong></p>
+      <p>Follow Us</p>
+    </div>
+
+    <!-- Conteúdo principal -->
+    <div class="footer-main">
+      <div class="col">
+        <h4>Contact</h4>
+        <p class="texto-footer">328 Queensberry Street, North Melbourne VIC3051,<br>Australia.</p>
+        <p class="email">hi@viatours.com</p>
+      </div>
+
+      <div class="col">
+        <h4>Company</h4>
+        <ul class="company">
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Tourz Reviews</a></li>
+          <li><a href="#">Contact Us</a></li>
+          <li><a href="#">Travel Guides</a></li>
+          <li><a href="#">Data Policy</a></li>
+          <li><a href="#">Cookie Policy</a></li>
+          <li><a href="#">Legal</a></li>
+          <li><a href="#">Sitemap</a></li>
+        </ul>
+      </div>
+
+      <div class="col support">
+        <h4>Support</h4>
+        <ul class="support">
+          <li><a href="#">Get in Touch</a></li>
+          <li><a href="#">Help center</a></li>
+          <li><a href="#">Live chat</a></li>
+          <li><a href="#">How it works</a></li>
+        </ul>
+
+        </div>
+
+      <div class="col newsletter">
+        <h4>Newsletter</h4>
+        <p class="texto-footer">Subscribe to the free newsletter and stay up to date</p>
+
+<form class="form-email-footer">
+        <div class="campo-footer">
+          <input type="email"  placeholder="Your email address">
+          
+        </div>
+      </form>
+
+        <h4 class="apps-title">Mobile Apps</h4>
+        <ul class="apps">
+          <li><a href="#">iOS App</a></li>
+          <li><a href="#">Android App</a></li>
+        </ul>
 </body>
 </html>
