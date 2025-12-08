@@ -5,7 +5,7 @@
 }
 
 body {
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-family: sans-serif;
   color: #333;
 }
 
@@ -45,7 +45,7 @@ ul a {
 }
 
 .busca-cabecalho {
-  color: #757575 !important;
+  color: #757575;
 }
 
 .btn-laranja {
@@ -71,18 +71,7 @@ ul a {
   position: relative;
 }
 
-.banner-principal::before {
-  content: '';
-  position: absolute;
-  top: 0; left: 0; right: 0; bottom: 0;
-  background: rgba(0,0,0,0.4);
-}
 
-.conteudo-banner {
-  position: relative;
-  z-index: 2;
-  max-width: 1100px;
-}
 
 .texto-central h1 {
   font-size: 64px;
@@ -184,7 +173,7 @@ ul a {
 
 .motivo p {
   font-size: 15px;
-  color: #666;
+  color: #05073C;
   line-height: 1.6;
 }
 
@@ -462,7 +451,7 @@ ul a {
 
 /* TOP TRENDING - CARROSSEL SIMPLES */
 .top-trending{
-  padding: 100px 20px;
+  padding: 100px 50px;
   background: #f8f9fa;
 }
 
@@ -491,11 +480,11 @@ ul a {
 .carrossel::-webkit-scrollbar { display: none; } /* esconde barra */
 
 .card-trend{
-  flex: 0 0 320px;           /* tamanho fixo do card */
+  flex: 0 0 250px;           /* tamanho fixo do card */
   background: white;
   border-radius: 20px;
   overflow: hidden;
-  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  box-shadow: 0 10px 30px rgba(7, 6, 6, 0.1);
   scroll-snap-align: start;
 }
 
